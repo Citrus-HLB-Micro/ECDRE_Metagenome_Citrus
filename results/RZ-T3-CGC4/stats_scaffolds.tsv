@@ -1,0 +1,2 @@
+n_scaffolds	n_contigs	scaf_bp	contig_bp	gap_pct	scaf_N50	scaf_L50	ctg_N50	ctg_L50	scaf_N90	scaf_L90	ctg_N90	ctg_L90	scaf_max	ctg_max	scaf_n_gt50K	scaf_pct_gt50K	gc_avg	gc_std	filename
+2975496	2975496	1920943603	1920943603	0.000	710970	665	710970	665	2365242	345	2365242	345	665592	665592	224	1.066	0.60517	0.11578	/bigdata/stajichlab/shared/projects/ECDRE/Metagenomics/Soils/work/34/4ed7280c34da7ac6af5e5db8ba6ba8/RZ-T3-CGC4_R.fa
